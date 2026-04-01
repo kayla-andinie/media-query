@@ -1,0 +1,42 @@
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/*mobile-hp*/
+@media only screen and (min-width:480px) {
+    h1 {
+        font-size: xx-small;
+    }
+    h1 {
+        background-color: rgb(16, 45, 107);
+    }
+    p {
+        background-color: rgb(135, 141, 212);
+    }
+}
+
+/*tablet-tab*/
+@media only screen and (min-width:768px) {
+    h1 {
+        font-size: medium;
+    }
+    h1 {
+        background-color: lightblue;
+    }
+    p {
+        background-color: grey;
+    }
+}
+
+/*pc-laptop*/
+@media only screen and (min-width:1200px) {
+    h1 {
+        font-size: xx-large;
+    }
+    h1 {
+        background-color: pink;
+    }
+    p {
+        background-color: lightsalmon;
+    }
+}
